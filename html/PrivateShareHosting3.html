@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@500..700&display=swap"
+        rel="stylesheet">
+    <!-- AOS (Animate On Scroll) library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="../CSS/privateShareHosting3.css">
+
+
+
+    <title>Private Share Hosting</title>
+</head>
+
+<body class="bg-[#f8f9fa] font-sans antialiased text-[#212529] ">
+
+
+    <!-- Navigation Bar (Dynamic Routing Integrations) -->
+    <nav
+        class="bg-white/80 backdrop-blur-xl shadow-xs sticky top-0 z-50 border-b-4 border-pink-100/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Logo with micro-spring interaction -->
+                <div onclick="switchView('home-view')"
+                    class="flex items-center space-x-2 transform hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer group">
+                    <div
+                        class="w-11 h-11 bg-pink-400 rounded-2xl flex items-center justify-center text-white shadow-md shadow-pink-200 group-hover:rotate-12 transition-transform">
+                        <i class="fa-solid fa-cloud text-xl"></i>
+                    </div>
+                    <span class="cute-title text-3xl font-bold tracking-tight text-slate-800 flex items-center gap-1">
+                        SABAY<span class="text-pink-400">HOST</span>
+                   <img src="../image/star-removebg-preview.png" class="w-10 h-10 inline-block">
+                    </span>
+                </div>
+
+                <!-- Desktop Menu with clean expanding border lines -->
+                <div class="hidden md:flex space-x-8 font-bold text-xl">
+
+
+                    <div class="hidden md:flex space-x-8 font-bold text-xl">
+                        <a href="../index.html" class="text-slate-600 hover:text-blue-600">Home</a>
+                        <a href="technical.html" class="text-slate-600 hover:text-blue-600">Technical</a>
+                        <a href="services.html" class="text-slate-600 hover:text-blue-600">Services</a>
+                        <a href="hosting.html" class="text-slate-600 hover:text-blue-600">HostingPlans</a>
+                        <a href="cloudvps.html" class="text-slate-600 hover:text-blue-600">Cloud VPS</a>
+                        <a href="course.html" class="text-slate-600 hover:text-blue-600">Our Courses</a>
+                    </div>
+
+
+
+                </div>
+
+                <!-- Telegram Button with subtle microscale effects -->
+                <div class="hidden md:block  animate-delay-200 bg-pink-100/10 ">
+                    <a href="" target="_blank"
+                        class="relative overflow-hidden bg-gradient-to-r from-pink-400 to-rose-400 text-white px-3 py-3 rounded-2xl font-bold shadow-md shadow-pink-100 hover:shadow-xl hover:shadow-pink-200 hover:-translate-y-1 active:translate-y-0 transition-all duration-300 flex items-center gap-2 group cursor-pointer">
+                        <i class="fab fa-telegram text-lg transform group-hover:rotate-12 transition-transform"></i>
+                        Say Hello!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+    <div class="max-w-6xl mx-auto p-4 md:p-6 mt-6 flex flex-col lg:flex-row gap-6" data-aos="fade-up"
+        data-aos-delay="200">
+
+        <div class="w-full lg:w-2/3 bg-white rounded-lg border border-gray-200 shadow-sm overflow-hidden">
+            <div class="bg-gradient-to-r from-green-600 to-green-500 h-1.5 w-full"></div>
+            <div class="p-6">
+                <h2 class="text-xl md:text-2xl font-bold text-center text-[#1e293b] mb-6">Configure Share Hosting</h2>
+
+                <div
+                    class="border border-gray-100 rounded-lg p-5 mb-8 flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-white shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
+                    <div>
+                        <h3 class="font-bold text-xl text-gray-800">Configure Share Hosting</h3>
+                        <div class="flex flex-wrap gap-x-4 gap-y-1 text-xs text-gray-500 mt-2">
+                            <span><strong class="text-gray-700">CPU:</strong> vCPU: 4 Physical Cores</span>
+                            <span><strong class="text-gray-700">RAM:</strong> RAM: 32 GB</span>
+                            <span><strong class="text-gray-700">Storage:</strong> 240 GB NVMe</span>
+                        </div>
+                    </div>
+                    <div class="md:text-right">
+                        <div class="text-sm text-gray-500">Monthly Base Price <span
+                                class="text-lg font-bold text-gray-800 ml-1">$11.59</span></div>
+                        <span
+                            class="inline-block bg-red-700 text-white font-semibold text-[11px] px-2.5 py-0.5 rounded-sm mt-1 uppercase tracking-wide">No
+                            Setup Fee</span>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="font-bold text-lg text-gray-800 mb-3">1. Select your term length</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <label
+                            class="relative border-2 rounded-md p-3.5 flex items-center cursor-pointer transition-all hover:bg-gray-50 select-none border-gray-200"
+                            id="label-term-3">
+                            <input type="radio" name="term" value="3"
+                                class="w-4 h-4 text-green-600 focus:ring-green-500 border-gray-300"
+                                onchange="handleSelection(this); updateSidebarItems()">
+                            <span class="ml-3 font-semibold text-sm text-gray-700">3 Months</span>
+                        </label>
+                        <label
+                            class="relative border-2 rounded-md p-3.5 flex flex-wrap items-center justify-between cursor-pointer transition-all hover:bg-gray-50 select-none border-gray-200"
+                            id="label-term-6">
+                            <div class="flex items-center">
+                                <input type="radio" name="term" value="6"
+                                    class="w-4 h-4 text-green-600 focus:ring-green-500 border-gray-300"
+                                    onchange="handleSelection(this); updateSidebarItems()">
+                                <span class="ml-3 font-semibold text-sm text-gray-700">6 Months</span>
+                            </div>
+                            <span class="bg-[#198754] text-white font-bold text-[10px] px-1.5 py-0.5 rounded ml-2">SAVE
+                                $2.22</span>
+                        </label>
+                        <label
+                            class="relative border-2 rounded-md p-3.5 flex flex-wrap items-center justify-between cursor-pointer transition-all hover:bg-gray-50 select-none border-green-600 bg-green-50/20"
+                            id="label-term-12">
+                            <div class="flex items-center">
+                                <input type="radio" name="term" value="12"
+                                    class="w-4 h-4 text-green-600 focus:ring-green-500 border-gray-300" checked
+                                    onchange="handleSelection(this); updateSidebarItems()">
+                                <span class="ml-3 font-semibold text-sm text-gray-700">12 Months</span>
+                            </div>
+                            <span class="bg-[#198754] text-white font-bold text-[10px] px-1.5 py-0.5 rounded ml-2">SAVE
+                                $5.50</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="font-bold text-lg text-gray-800 mb-3">2. Region</h3>
+                    <div class="space-y-2.5">
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-green-600 bg-green-50/20"
+                            id="label-region-0">
+                            <div class="flex items-center">
+                                <input type="radio" name="region" value="0" checked
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('region', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">European Union</span>
+                            </div>
+                            <span class="text-sm font-bold text-gray-700">Free</span>
+                        </label>
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-region-2.8">
+                            <div class="flex items-center">
+                                <input type="radio" name="region" value="2.8"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('region', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">Asia (Singapore)</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs text-green-600 font-semibold"><i
+                                        class="fa-solid fa-cloud mr-1"></i> Best Latency 36 ms</span>
+                                <span class="text-sm font-bold text-gray-700">$2.8 per month</span>
+                            </div>
+                        </label>
+
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-region-4.8">
+                            <div class="flex items-center">
+                                <input type="radio" name="region" value="4.8"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('region', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">Asia (Cambodia)</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs text-green-600 font-semibold"><i
+                                        class="fa-solid fa-cloud mr-1"></i> Best Latency 26 ms</span>
+                                <span class="text-sm font-bold text-gray-700">$4.8 per month</span>
+                            </div>
+                        </label>
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-region-1.8">
+                            <div class="flex items-center">
+                                <input type="radio" name="region" value="1.8"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('region', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">Asia (Japan)</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-xs text-green-500 font-semibold"><i
+                                        class="fa-solid fa-cloud mr-1"></i> Good Latency</span>
+                                <span class="text-sm font-bold text-gray-700">$1.8 per month</span>
+                            </div>
+                        </label>
+
+
+
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="font-bold text-lg text-gray-800 mb-3">3. Storage Type</h3>
+                    <div class="space-y-2.5">
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-green-600 bg-green-50/20"
+                            id="label-storage-0">
+                            <div class="flex items-center">
+                                <input type="radio" name="storage" value="0" checked
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('storage', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">400 GB SSD</span>
+                            </div>
+                            <span class="text-sm font-bold text-gray-700">Free</span>
+                        </label>
+
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-storage-3.69">
+                            <div class="flex items-center">
+                                <input type="radio" name="storage" value="3.69"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('storage', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">150 GB NVMe</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span
+                                    class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-medium">Paid</span>
+                                <span class="text-sm font-bold text-gray-700">$3.69 per month</span>
+                            </div>
+                        </label>
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-storage-4.20">
+                            <div class="flex items-center">
+                                <input type="radio" name="storage" value="4.20"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('storage', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">600 GB SSD</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span
+                                    class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-medium">Paid</span>
+                                <span class="text-sm font-bold text-gray-700">$4.20 per month</span>
+                            </div>
+                        </label>
+
+
+
+
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="font-bold text-lg text-gray-800 mb-3">4. Image</h3>
+                    <div class="space-y-2.5">
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-green-600 bg-green-50/20"
+                            id="label-image-0">
+                            <div class="flex items-center">
+                                <input type="radio" name="image" value="0" checked
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('image', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700 flex items-center gap-2"><i
+                                        class="fa-brands fa-ubuntu text-[#E95420]"></i> Ubuntu 24.04</span>
+                            </div>
+                            <span class="text-sm font-bold text-gray-700">Free</span>
+                        </label>
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-image-13.59">
+                            <div class="flex items-center">
+                                <input type="radio" name="image" value="13.59"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('image', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700 flex items-center gap-2"><i
+                                        class="fa-brands fa-windows text-[#0078D4]"></i> Windows Server 2022
+                                    Datacenter</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span
+                                    class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-medium">Paid</span>
+                                <span class="text-sm font-bold text-gray-700">$13.59 per month</span>
+                            </div>
+                        </label>
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-image-35.59">
+                            <div class="flex items-center">
+                                <input type="radio" name="image" value="35.59"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('image', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700 flex items-center gap-2"><i
+                                        class="fa-brands fa-cpanel text-[#FF6C2C]"></i> cPanel/WHM (5 accounts)</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span
+                                    class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-medium">Paid</span>
+                                <span class="text-sm font-bold text-gray-700">$35.59 per month</span>
+                            </div>
+                        </label>
+
+
+
+                    </div>
+                </div>
+
+                <div class="mb-4">
+                    <h3 class="font-bold text-lg text-gray-800 mb-3">5. Networking</h3>
+                    <div class="space-y-2.5">
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-green-600 bg-green-50/20"
+                            id="label-net-0">
+                            <div class="flex items-center">
+                                <input type="radio" name="net" value="0" checked
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('net', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">1 IP Address</span>
+                            </div>
+                            <span class="text-sm font-bold text-gray-700">Free</span>
+                        </label>
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-net-9.90">
+                            <div class="flex items-center">
+                                <input type="radio" name="net" value="9.90"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('net', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">1 IP Address + SSL
+                                    certificate</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span
+                                    class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-medium">Paid</span>
+                                <span class="text-sm font-bold text-gray-700">$118.89/year</span>
+                            </div>
+                        </label>
+                        <label
+                            class="border-2 rounded-md p-3 flex items-center justify-between cursor-pointer hover:bg-gray-50 border-gray-200"
+                            id="label-net-32.46">
+                            <div class="flex items-center">
+                                <input type="radio" name="net" value="32.46"
+                                    class="w-4 h-4 text-green-600 border-gray-300"
+                                    onchange="handleRadioGroup('net', this); updateSidebarItems()">
+                                <span class="ml-3 text-sm font-semibold text-gray-700">1 IP Address + SSL certificate
+                                    (wildcard)</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span
+                                    class="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded font-medium">Paid</span>
+                                <span class="text-sm font-bold text-gray-700">$389.59/year</span>
+                            </div>
+                        </label>
+
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="w-full lg:w-1/3 h-fit sticky top-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="bg-white rounded-lg border border-gray-200 shadow-lg overflow-hidden relative">
+                <div class="bg-[#d31515] h-1.5 w-full absolute top-0"></div>
+                <div class="pt-5 px-6 flex justify-center">
+                    <div class="bg-[#d31515] text-white w-7 h-7 rounded-md flex items-center justify-center text-xs"><i
+                            class="fa-solid fa-bars"></i></div>
+                </div>
+
+                <div class="p-6 pt-2 text-center">
+                    <span class="text-xs text-gray-400 font-medium tracking-wide block mb-0.5">Order Summary</span>
+                    <h3 class="font-bold text-xl text-gray-800 border-b border-gray-100 pb-4">Cloud VDS M</h3>
+
+                    <div class="mt-4 space-y-3.5 text-sm text-gray-600" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex justify-between items-center"><span>Term Length :</span><span id="sTerm"
+                                class="font-bold text-gray-800">$943.08</span></div>
+                        <div class="flex justify-between items-center"><span>Region :</span><span id="sReg"
+                                class="font-bold text-gray-800">$0.00</span></div>
+                        <div class="flex justify-between items-center"><span>Storage :</span><span id="sSto"
+                                class="font-bold text-gray-800">$0.00</span></div>
+                        <div class="flex justify-between items-center"><span>Image :</span><span id="sImg"
+                                class="font-bold text-gray-800">$0.00</span></div>
+                        <div class="flex justify-between items-center"><span>Networking :</span><span id="sNet"
+                                class="font-bold text-gray-800">$0.00</span></div>
+                        <div class="flex justify-between items-center border-b border-gray-100 pb-4"><span>Setup Fee
+                                :</span><span id="sSetup" class="font-bold text-gray-800">$15.00</span></div>
+
+                    </div>
+
+                    <div class="mt-5">
+                        <button onclick="calcTotal()"
+                            class="w-full bg-[#7ec100] text-white py-2 px-4 rounded font-bold text-sm shadow-sm hover:bg-[#6fa800] transition-colors flex items-center justify-center gap-1.5 mb-5">
+                            <i class="fa-solid fa-calculator"></i> Calculate Price
+                        </button>
+                        <div class="text-[#76b503] text-xs font-semibold" id="sSave">Latest Offer - SAVE $5.50</div>
+                        <div class="text-3xl font-black text-gray-900 mt-1" id="sTotal">$0.00<span
+                                class="text-sm font-normal text-gray-500" id="sTotalLabel">/ Year</span></div>
+
+                        <button onclick="openPaymentModal()"
+                            class="w-full bg-[#18224b] text-white mt-5 py-2.5 rounded font-bold text-sm tracking-wide shadow hover:bg-[#111938] transition-all">
+                            Continue
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="paymentModal"
+        class="fixed inset-0 bg-black/50 z-50 flex items-center justify-center hidden p-4 animate-fade-in">
+        <div class="bg-[#1e293b] rounded-2xl shadow-2xl w-full max-w-md overflow-hidden relative border border-gray-700 transition-all transform scale-95 duration-300"
+            id="modalCard">
+
+            <div class="h-12 w-full flex items-center justify-end px-4 border-b border-gray-700 bg-[#1e293b]">
+                <button onclick="closePaymentModal()"
+                    class="text-gray-400 hover:text-white transition-colors w-6 h-6 flex items-center justify-center rounded-full bg-gray-800">
+                    <i class="fa-solid fa-xmark text-sm"></i>
+                </button>
+            </div>
+
+            <div class="p-5 bg-gray-50">
+
+                <div class="space-y-3" id="providerSelectionList">
+                    <div
+                        class="bg-gray-100 border border-gray-200 rounded-xl p-4 flex justify-between items-center mb-2">
+                        <span class="text-sm font-medium text-gray-500">Total Valuation:</span>
+                        <span class="text-2xl font-black text-blue-600" id="modalInvoiceTotal">$0.00</span>
+                    </div>
+
+                    <button onclick="selectProvider('ABA')"
+                        class="w-full bg-white border border-gray-200 hover:border-blue-500 hover:bg-blue-50/10 p-3.5 rounded-xl flex items-center justify-between transition-all group">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 bg-[#0f4c81] rounded-lg flex items-center justify-center font-bold text-white text-xs tracking-tight shadow-sm">
+                                ABA</div>
+                            <span class="text-sm font-bold text-gray-700 group-hover:text-blue-600">ABA Pay / KHQR
+                                Mobile</span>
+                        </div>
+                        <i
+                            class="fa-solid fa-chevron-right text-gray-400 text-xs transition-transform group-hover:translate-x-0.5"></i>
+                    </button>
+
+                    <button onclick="selectProvider('Wing')"
+                        class="w-full bg-white border border-gray-200 hover:border-emerald-500 hover:bg-emerald-50/10 p-3.5 rounded-xl flex items-center justify-between transition-all group">
+                        <div class="flex items-center gap-3">
+                            <div
+                                class="w-10 h-10 bg-[#7ec100] rounded-lg flex items-center justify-center font-bold text-white text-xs tracking-tight shadow-sm">
+                                WING</div>
+                            <span class="text-sm font-bold text-gray-700 group-hover:text-emerald-600">Wing Bank
+                                Transfer Gateway</span>
+                        </div>
+                        <i
+                            class="fa-solid fa-chevron-right text-gray-400 text-xs transition-transform group-hover:translate-x-0.5"></i>
+                    </button>
+                </div>
+
+                <div id="qrEngineWindow" class="hidden text-center py-2 animate-fade-in relative">
+                    <button onclick="backToProviders()"
+                        class="absolute top-0 left-0 text-xs font-semibold text-gray-500 hover:text-gray-800 flex items-center gap-1">
+                        <i class="fa-solid fa-arrow-left"></i> Back
+                    </button>
+
+                    <span class="text-xs text-gray-400 font-medium block mb-3 mt-1" id="qrInstruction">Scan Pay
+                        Now</span>
+
+                    <div
+                        class="inline-block bg-white p-6 border border-gray-100 rounded-2xl shadow-sm relative w-full max-w-[280px]">
+                        <a id="qrDownloadLink" href="../image/aba.jpg" download="payment-qr.jpg"
+                            class="block cursor-pointer transform hover:scale-[1.02] transition-transform relative group">
+                            <div class="w-full aspect-square bg-white rounded-lg flex flex-col items-center justify-center relative overflow-hidden"
+                                id="qrContainer">
+
+                                <div id="qrHeaderBadge"
+                                    class="bg-red-600 text-white font-bold text-[9px] py-1 px-3 w-full absolute top-0 text-center tracking-widest">
+                                    KHQR</div>
+
+                                <img id="qrCodeImage" src="../image/aba.jpg" alt="Payment QR"
+                                    class=" w-full max-w-[280px] object-contain" />
+
+                                <div
+                                    class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex flex-col items-center justify-center text-white text-xs font-bold gap-1 rounded-lg">
+                                    <i class="fa-solid fa-arrow-down-to-line text-base"></i>
+                                    <span>Save QR Image</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="mt-4">
+                        <h5 class="text-sm font-bold text-gray-800" id="accountHolder">Put Chan Thy</h5>
+                        <p class="text-[10px] uppercase font-bold tracking-wider text-gray-400 mt-0.5" id="merchantTag">
+                            SABAYHOST WING GATEWAY</p>
+                    </div>
+
+                    <div
+                        class="mt-4 flex items-center justify-center gap-1.5 text-emerald-600 text-[11px] font-semibold bg-emerald-50 py-2 rounded-xl mx-4">
+                        <i class="fa-solid fa-shield-halved text-xs"></i> Automation engine verifies transactions
+                        automatically.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <!-- buttonroll chat -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 select-none">
+
+        <div id="telegram-panel"
+            class="bg-white rounded-2xl p-5 shadow-[0_15px_50px_-10px_rgba(0,0,0,0.15)] border border-slate-100 w-64 text-center transition-all duration-300 origin-bottom-right opacity-0 scale-75 translate-y-8 pointer-events-none flex flex-col items-center">
+
+            <div class="relative w-11 h-11 mb-4">
+                <div
+                    class="relative w-full h-full bg-slate-900 text-white rounded-full flex items-center justify-center border border-slate-100 shadow-sm overflow-hidden">
+                    <i class="fa-solid fa-user-astronaut text-base text-amber-400"></i>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 shadow-inner mb-4 relative">
+
+                <a href=" "><img src="../image/download.jpg" alt="Telegram QR"
+                        class="w-36 h-36 mx-auto rounded-lg"></a>
+
+                <span class="block text-[11px] font-bold tracking-wider text-blue-500 mt-2">@ChanThy_Put</span>
+            </div>
+
+            <p class="text-xs text-slate-400 mb-1">Contact us via</p>
+            <a href=" " target="_blank"
+                class="text-sm font-semibold text-slate-600 hover:text-blue-500 transition-colors">
+                Telegram
+            </a>
+        </div>
+
+        <button id="widget-toggle-btn" onclick="toggleTelegramWidget()"
+            class="w-14 h-14 bg-transparent flex items-center justify-center hover:scale-110 active:scale-90 cursor-pointer transition-transform duration-500 relative group focus:outline-none">
+
+            <svg class="w-full h-full drop-shadow-md rolling-icon" viewBox="0 0 56 56" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <rect x="12" y="14" width="30" height="24" rx="7" fill="#bfe7f6" />
+                <rect x="15" y="11" width="29" height="24" rx="7" fill="#ecf9ff" stroke="#42b2d6" stroke-width="2.5" />
+                <circle cx="23.5" cy="23" r="2" fill="#42b2d6" />
+                <circle cx="29.5" cy="23" r="2" fill="#42b2d6" />
+                <circle cx="35.5" cy="23" r="2" fill="#42b2d6" />
+            </svg>
+        </button>
+
+        <div id="telegram-qr-container"
+            class="hidden absolute bottom-20 right-0 p-4 bg-white shadow-xl rounded-2xl border border-pink-100">
+            <p class="text-xs font-bold text-center mb-2 text-slate-700">Scan to chat!</p>
+            <div class="w-36 h-36 bg-slate-200 rounded-xl flex items-center justify-center"><img
+                    src=" " alt=""></div>
+        </div>
+    </div>
+
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact"
+        class="bg-white p-8 rounded-3xl border-3 border-pink-50 hover:border-pink-200  text-slate 400 pt-20 pb-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 relative z-10">
+            <div data-aos="fade-up" data-aos-delay="100">
+                <span class="text-1xl font-pink text-white tracking-wider">SABAY<span
+                        class="cute-title text-1xl md:text-2xl font-bold mb-3 text-pink-400 leading-tight">HOST</span></span>
+                <p class="mt-4 text-sm leading-relaxed text-slate-400">
+                    Providing optimal, localized web services, custom software, and technology educational curriculum in
+                    Cambodia.
+                </p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="200">
+                <h4 class="text-white font-bold mb-5 tracking-wide">Our Services</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Technical
+                            System Support</a></li>
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Infrastructure
+                            Hosting</a></li>
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Software
+                            Development Services</a></li>
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Mobile
+                            App Services</a></li>
+                </ul>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="300">
+                <h4 class="text-white font-bold mb-5 tracking-wide">Contact Info</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-amber-500 w-5"></i>
+                        Phnom Penh, Cambodia</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-blue-500 w-5"></i><a
+                            href="tel:+85510935945">010 935 945</a>
+                    </li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-blue-500 w-5"></i><a
+                            href="tel:+85510935945">010 935 945</a>
+                    </li>
+                </ul>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="400">
+                <h4 class="text-white font-bold mb-5 tracking-wide">Connect</h4>
+                <a href=" " target="_blank"
+                    class="inline-flex items-center gap-2 bg-pink-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-blue-500 hover:scale-105 active:scale-95 transition-all duration-300 shadow-lg shadow-blue-500/10">
+                    <i class="fab fa-telegram text-base"></i> Telegram Channel
+                </a>
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-900 text-center text-xs text-slate-600">
+            <p>&copy; Copyright Sabay Host. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- <script src="./Saybayhost.js"></script> -->
+    <script src="../JS/privateShareHosting3.js"></script>
+
+    <!-- AOS Script Injection & Initialization for Viewport Capture -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+
+        AOS.init({
+            offset: 120,
+            delay: 80,
+            duration: 700,
+            easing: 'ease-out-quad',
+            once: true,
+        });
+    </script>
+
+
+
+</body>
+
+</html>

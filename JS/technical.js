@@ -1,0 +1,22 @@
+
+// telegram
+function toggleTelegramWidget() {
+    const btn = document.getElementById('widget-toggle-btn');
+    const panel = document.getElementById('telegram-panel');
+    
+    // Toggle the 'open' state on the button
+    btn.classList.toggle('open');
+    
+    // Check if the button is now 'open'
+    const isOpen = btn.classList.contains('open');
+
+    if (isOpen) {
+        // Show panel
+        panel.classList.remove('opacity-0', 'scale-75', 'translate-y-8', 'pointer-events-none');
+    } else {
+        // Hide panel
+        panel.classList.add('opacity-0', 'scale-75', 'translate-y-8', 'pointer-events-none');
+    }
+
+   
+}

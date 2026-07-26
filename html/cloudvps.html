@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Quicksand:wght@500..700&display=swap"
+        rel="stylesheet">
+    <!-- AOS (Animate On Scroll) library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="../CSS/cloudvps.css">
+</head>
+
+<body class="bg-[#FFFDF9] text-slate-700 overflow-x-hidden selection:bg-pink-200 selection:text-pink-900">
+
+
+    <nav
+        class="bg-white/80 backdrop-blur-xl shadow-xs sticky top-0 z-50 border-b-4 border-pink-100/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <!-- Logo with micro-spring interaction -->
+                <div onclick="switchView('home-view')"
+                    class="flex items-center space-x-2 transform hover:scale-110 active:scale-95 transition-all duration-300 cursor-pointer group">
+                    <div
+                        class="w-11 h-11 bg-pink-400 rounded-2xl flex items-center justify-center text-white shadow-md shadow-pink-200 group-hover:rotate-12 transition-transform">
+                        <i class="fa-solid fa-cloud text-xl"></i>
+                    </div>
+                    <span class="cute-title text-3xl font-bold tracking-tight text-slate-800 flex items-center gap-1">
+                        SABAY<span class="text-pink-400">HOST</span>
+                      <img src="../image/star-removebg-preview.png" class="w-10 h-10 inline-block">
+                    </span>
+                </div>
+
+                <!-- Desktop Menu with clean expanding border lines -->
+                <div class="hidden md:flex space-x-8 font-bold text-xl">
+
+
+                    <div class="hidden md:flex space-x-8 font-bold text-xl">
+                        <a href="../index.html" class="text-slate-600 hover:text-blue-600">Home</a>
+                        <a href="technical.html" class="text-slate-600 hover:text-blue-600">Technical</a>
+                        <a href="services.html" class="text-slate-600 hover:text-blue-600">Services</a>
+                        <a href="hosting.html" class="text-slate-600 hover:text-blue-600">HostingPlans</a>
+                        <a href="cloudvps.html" class="text-slate-600 hover:text-blue-600">Cloud VPS</a>
+                        <a href="course.html" class="text-slate-600 hover:text-blue-600">Our Courses</a>
+                    </div>
+
+
+                </div>
+
+                <!-- Telegram Button with subtle microscale effects -->
+                <div class="hidden md:block  animate-delay-200 ">
+                    <a href=" " target="_blank"
+                        class="relative overflow-hidden bg-gradient-to-r from-pink-400 to-rose-400 text-white px-3 py-3 rounded-2xl font-bold shadow-md shadow-pink-100 hover:shadow-xl hover:shadow-pink-200 hover:-translate-y-1 active:translate-y-0 transition-all duration-300 flex items-center gap-2 group cursor-pointer">
+                        <i class="fab fa-telegram text-lg transform group-hover:rotate-12 transition-transform"></i>
+                        Say Hello!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+
+
+    <!-- ADDED CLOUD VPS ON THE HOME PAGE VIEW AS REQUESTED -->
+    <section id="vps-home-pricing" class="py-24 bg-white border-t border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span
+                    class="bg-sky-100 text-sky-500 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full">Dedicated
+                    Powerhouses</span>
+                <h2 class="cute-title text-3xl font-bold text-slate-800 md:text-4xl mt-3 animate-bounce">
+                    High-Performance Cloud VPS
+                    Nodes</h2>
+                <p class="text-slate-400 font-medium mt-1">Fully dynamic virtual computing sandbox profiles ready to
+                    scale up.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto items-center">
+                <!-- VPS Tier M1 -->
+                <div data-aos="fade-right"
+                    class="bg-[#F4FAFC] rounded-3xl p-8 border-3 border-sky-100 flex flex-col justify-between hover:shadow-xl transition-all duration-300 h-[490px]">
+                    <div>
+                        <h3 class="cute-title text-lg font-bold text-sky-500">First Class</h3>
+                        <div class="mt-2 flex items-baseline text-slate-900">
+                            <span class="cute-title text-4xl font-bold tracking-tight">$1.10</span>
+                            <span class="ml-1 text-sm font-bold text-slate-400">/mo</span>
+                        </div>
+                        <ul class="mt-6 space-y-3.5 text-slate-600 font-semibold text-sm">
+                            <li><i class="fa-solid fa-microchip text-sky-400 mr-2"></i> vCPU: 6 Dynamic Cores</li>
+                            <li><i class="fa-solid fa-memory text-sky-400 mr-2"></i> RAM: 1 GB Dedicated Space</li>
+                            <li><i class="fa-solid fa-hard-drive text-sky-400 mr-2"></i> 200 GB SSD | 100 GB NVMe
+                            </li>
+                            <li><i class="fa-solid fa-shield-cat text-sky-400 mr-2"></i> Isolated Secure Sandbox
+                            </li>
+
+                            <!-- Add -->
+
+                            <li class="flex items-center gap-2 text-gray-700 font-medium">✓ Disk Space:</li>
+
+                            <li class="flex items-center gap-2 text-gray-600">✓ Discount: 0%</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ Bandwidth: 1 GB / 1 Gbps</li>
+
+
+
+                        </ul>
+
+
+
+                    </div>
+                    <button
+                        onclick="savePlanF('Cloud VPS M1', 11.59, '6 Core vCPU', '12 GB', '200 GB SSD | 100 GB NVMe')"
+                        class="mt-8 w-full bg-sky-400 hover:bg-sky-500 text-white py-4 rounded-2xl font-bold hover:scale-[1.02] active:scale-95 transition-all duration-200 cursor-pointer text-center">
+                        <a href="FirstClass.html"></a>
+                        Order &amp; Configure
+
+                    </button>
+                </div>
+
+                <!-- VPS Tier M2 -->
+                <div data-aos="fade-up"
+                    class="bg-[#F4FAFC] rounded-3xl p-8 border-3 border-sky-200 flex flex-col justify-between hover:shadow-xl transition-all duration-300 h-[490px]">
+                    <div>
+                        <h3 class="cute-title text-lg font-bold text-indigo-500">Second Class</h3>
+                        <div class="mt-2 flex items-baseline text-slate-900">
+                            <span class="cute-title text-4xl font-bold tracking-tight">$2.91</span>
+                            <span class="ml-1 text-sm font-bold text-slate-400">/mo</span>
+                        </div>
+                        <ul class="mt-6 space-y-3.5 text-slate-600 font-semibold text-sm">
+                            <li><i class="fa-solid fa-microchip text-indigo-400 mr-2"></i> vCPU: 12 Dynamic Cores
+                            </li>
+                            <li><i class="fa-solid fa-memory text-indigo-400 mr-2"></i> RAM: 24 GB Dedicated Space
+                            </li>
+                            <li><i class="fa-solid fa-hard-drive text-indigo-400 mr-2"></i> 400 GB SSD | 200 GB NVMe
+                            </li>
+                            <li><i class="fa-solid fa-network-wired text-indigo-400 mr-2"></i> Global Port Access
+                                Ready</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ DDoS Shield Enabled</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ Free SSL Available</li>
+
+                            <li class="flex items-center gap-2 text-gray-600">✓ Discount: 0%</li>
+
+                        </ul>
+                    </div>
+                    <button
+                        onclick="savePlanS('Cloud VPS M2', 22.99, '12 Core vCPU', '24 GB', '400 GB SSD | 200 GB NVMe')"
+                        class="mt-8 w-full bg-indigo-400 hover:bg-indigo-500 text-white py-4 rounded-2xl font-bold hover:scale-[1.02] active:scale-95 transition-all duration-200 cursor-pointer text-center">
+                        <a href="SecondClass.html"></a>
+                        Order &amp; Configure
+                    </button>
+                </div>
+
+                <!-- VPS Tier M3 -->
+                <div data-aos="fade-left"
+                    class="bg-[#F4FAFC] rounded-3xl p-8 border-3 border-sky-100 flex flex-col justify-between hover:shadow-xl transition-all duration-300 h-[490px]">
+                    <div>
+                        <h3 class="cute-title text-lg font-bold text-purple-500">Third Class</h3>
+                        <div class="mt-2 flex items-baseline text-slate-900">
+                            <span class="cute-title text-4xl font-bold tracking-tight">$3.99</span>
+                            <span class="ml-1 text-sm font-bold text-slate-400">/mo</span>
+                        </div>
+                        <ul class="mt-6 space-y-3.5 text-slate-600 font-semibold text-sm">
+                            <li><i class="fa-solid fa-microchip text-purple-400 mr-2"></i> vCPU: 24 Dynamic Cores
+                            </li>
+                            <li><i class="fa-solid fa-memory text-purple-400 mr-2"></i> RAM: 48 GB Dedicated Space
+                            </li>
+                            <li><i class="fa-solid fa-hard-drive text-purple-400 mr-2"></i> 800 GB SSD | 400 GB NVMe
+                            </li>
+                            <li><i class="fa-solid fa-circle-nodes text-purple-400 mr-2"></i> Scalable
+                                Multi-Clusters</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ Bandwidth: 1 TB / 1 Gbps</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ DDoS Shield Enabled</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ Free SSL Available</li>
+
+
+
+
+                        </ul>
+                    </div>
+                    <button
+                        onclick="savePlanT('Cloud VPS M3', 45.50, '24 Core vCPU', '48 GB', '800 GB SSD | 400 GB NVMe')"
+                        class="mt-8 w-full bg-purple-400 hover:bg-purple-500 text-white py-4 rounded-2xl font-bold hover:scale-[1.02] active:scale-95 transition-all duration-200 cursor-pointer text-center">
+                        <a href="ThirdClass.html"></a>
+                        Order &amp; Configure
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ADDED CLOUD VPS ON THE HOME PAGE VIEW AS REQUESTED -->
+    <section id="vps-home-pricing" class="py-24 bg-white border-t border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <span
+                    class="bg-sky-100 text-sky-500 text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full">Dedicated
+                </span>
+                <h2 class="cute-title text-3xl font-bold text-slate-800 md:text-4xl mt-3 animate-bounce">
+                </h2>
+                <p class="text-slate-400 font-medium mt-1">Fully dynamic virtual computing sandbox profiles ready to
+                    scale up.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto items-center">
+                <!-- VPS Tier M1 -->
+                <div data-aos="fade-right"
+                    class="bg-[#F4FAFC] rounded-3xl p-8 border-3 border-sky-100 flex flex-col justify-between hover:shadow-xl transition-all duration-300 h-[490px]">
+                    <div>
+                        <h3 class="cute-title text-lg font-bold text-sky-500">Private Share Hosting</h3>
+                        <div class="mt-2 flex items-baseline text-slate-900">
+                            <span class="cute-title text-4xl font-bold tracking-tight">$5.59</span>
+                            <span class="ml-1 text-sm font-bold text-slate-400">/mo</span>
+                        </div>
+                        <ul class="mt-6 space-y-3.5 text-slate-600 font-semibold text-sm">
+                            <li><i class="fa-solid fa-microchip text-sky-400 mr-2"></i> vCPU: 6 Dynamic Cores</li>
+                            <li><i class="fa-solid fa-memory text-sky-400 mr-2"></i> RAM: 12 GB Dedicated Space</li>
+                            <li><i class="fa-solid fa-hard-drive text-sky-400 mr-2"></i> 200 GB SSD | 100 GB NVMe
+                            </li>
+                            <li><i class="fa-solid fa-shield-cat text-sky-400 mr-2"></i> Isolated Secure Sandbox
+                            </li>
+
+                            <li class="flex items-center gap-2 text-gray-700 font-medium">✓ Disk Space:</li>
+
+                            <li class="flex items-center gap-2 text-gray-600">✓ Discount: 0%</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ Bandwidth: 1 GB / 1 Gbps</li>
+
+
+
+                        </ul>
+                    </div>
+                    <button
+                        onclick="savePlanP('Cloud VPS M1', 11.59, '6 Core vCPU', '12 GB', '200 GB SSD | 100 GB NVMe')"
+                        class="mt-8 w-full bg-sky-400 hover:bg-sky-500 text-white py-4 rounded-2xl font-bold hover:scale-[1.02] active:scale-95 transition-all duration-200 cursor-pointer text-center">
+                        <a href="PrivateShareHosting.html"></a>
+                        Order &amp; Configure
+
+                    </button>
+                </div>
+
+                <!-- VPS Tier M2 -->
+                <div data-aos="fade-up"
+                    class="bg-[#F4FAFC] rounded-3xl p-8 border-3 border-sky-200 flex flex-col justify-between hover:shadow-xl transition-all duration-300 h-[490px]">
+                    <div>
+                        <h3 class="cute-title text-lg font-bold text-indigo-500">Private Share Hosting</h3>
+                        <div class="mt-2 flex items-baseline text-slate-900">
+                            <span class="cute-title text-4xl font-bold tracking-tight">$6.59</span>
+                            <span class="ml-1 text-sm font-bold text-slate-400">/mo</span>
+                        </div>
+                        <ul class="mt-6 space-y-3.5 text-slate-600 font-semibold text-sm">
+                            <li><i class="fa-solid fa-microchip text-indigo-400 mr-2"></i> vCPU: 12 Dynamic Cores
+                            </li>
+                            <li><i class="fa-solid fa-memory text-indigo-400 mr-2"></i> RAM: 24 GB Dedicated Space
+                            </li>
+                            <li><i class="fa-solid fa-hard-drive text-indigo-400 mr-2"></i> 400 GB SSD | 200 GB NVMe
+                            </li>
+                            <li><i class="fa-solid fa-network-wired text-indigo-400 mr-2"></i> Global Port Access
+                                Ready</li>
+
+                            <li class="flex items-center gap-2 text-gray-600">✓ Bandwidth: 1 TB / 1 Gbps</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ DDoS Shield Enabled</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ Free SSL Available</li>
+
+
+                        </ul>
+                    </div>
+                    <button
+                        onclick="savePlanPP('Cloud VPS M2', 22.99, '12 Core vCPU', '24 GB', '400 GB SSD | 200 GB NVMe')"
+                        class="mt-8 w-full bg-indigo-400 hover:bg-indigo-500 text-white py-4 rounded-2xl font-bold hover:scale-[1.02] active:scale-95 transition-all duration-200 cursor-pointer text-center">
+                        <a href="PrivateShareHosting2.html"></a>
+                        Order &amp; Configure
+                    </button>
+                </div>
+
+                <!-- VPS Tier M3 -->
+                <div data-aos="fade-left"
+                    class="bg-[#F4FAFC] rounded-3xl p-8 border-3 border-sky-100 flex flex-col justify-between hover:shadow-xl transition-all duration-300 h-[490px]">
+                    <div>
+                        <h3 class="cute-title text-lg font-bold text-purple-500">Cloud VPS M3</h3>
+                        <div class="mt-2 flex items-baseline text-slate-900">
+                            <span class="cute-title text-4xl font-bold tracking-tight">$11.59</span>
+                            <span class="ml-1 text-sm font-bold text-slate-400">/mo</span>
+                        </div>
+                        <ul class="mt-6 space-y-3.5 text-slate-600 font-semibold text-sm">
+                            <li><i class="fa-solid fa-microchip text-purple-400 mr-2"></i> vCPU: 24 Dynamic Cores
+                            </li>
+                            <li><i class="fa-solid fa-memory text-purple-400 mr-2"></i> RAM: 48 GB Dedicated Space
+                            </li>
+                            <li><i class="fa-solid fa-hard-drive text-purple-400 mr-2"></i> 800 GB SSD | 400 GB NVMe
+                            </li>
+                            <li><i class="fa-solid fa-circle-nodes text-purple-400 mr-2"></i> Scalable
+                                Multi-Clusters</li>
+
+                            <li class="flex items-center gap-2 text-gray-700 font-medium">✓ Disk Space:</li>
+
+                            <li class="flex items-center gap-2 text-gray-600">✓ Discount: 20%</li>
+                            <li class="flex items-center gap-2 text-gray-600">✓ Bandwidth: 1 GB / 1 Gbps</li>
+
+
+                        </ul>
+                    </div>
+                    <button
+                        onclick="savePlanPPP('Cloud VPS M3', 45.50, '24 Core vCPU', '48 GB', '800 GB SSD | 400 GB NVMe')"
+                        class="mt-8 w-full bg-purple-400 hover:bg-purple-500 text-white py-4 rounded-2xl font-bold hover:scale-[1.02] active:scale-95 transition-all duration-200 cursor-pointer text-center">
+                        <a href="PrivateShareHosting3.html"></a>
+                        Order &amp; Configure
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+    <!-- buttonroll chat -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3 select-none">
+
+        <div id="telegram-panel"
+            class="bg-white rounded-2xl p-5 shadow-[0_15px_50px_-10px_rgba(0,0,0,0.15)] border border-slate-100 w-64 text-center transition-all duration-300 origin-bottom-right opacity-0 scale-75 translate-y-8 pointer-events-none flex flex-col items-center">
+
+            <div class="relative w-11 h-11 mb-4">
+                <div
+                    class="relative w-full h-full bg-slate-900 text-white rounded-full flex items-center justify-center border border-slate-100 shadow-sm overflow-hidden">
+                    <i class="fa-solid fa-user-astronaut text-base text-amber-400"></i>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 shadow-inner mb-4 relative">
+
+                <a href=" "><img src="../image/download.jpg" alt="Telegram QR"
+                        class="w-36 h-36 mx-auto rounded-lg"></a>
+
+                <span class="block text-[11px] font-bold tracking-wider text-blue-500 mt-2">@ChanThy_Put</span>
+            </div>
+
+            <p class="text-xs text-slate-400 mb-1">Contact us via</p>
+            <a href=" " target="_blank"
+                class="text-sm font-semibold text-slate-600 hover:text-blue-500 transition-colors">
+                Telegram
+            </a>
+        </div>
+
+        <button id="widget-toggle-btn" onclick="toggleTelegramWidget()"
+            class="w-14 h-14 bg-transparent flex items-center justify-center hover:scale-110 active:scale-90 cursor-pointer transition-transform duration-300 relative group focus:outline-none">
+
+            <svg class="w-full h-full drop-shadow-md rolling-icon" viewBox="0 0 56 56" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <rect x="12" y="14" width="30" height="24" rx="7" fill="#bfe7f6" />
+                <rect x="15" y="11" width="29" height="24" rx="7" fill="#ecf9ff" stroke="#42b2d6" stroke-width="2.5" />
+                <circle cx="23.5" cy="23" r="2" fill="#42b2d6" />
+                <circle cx="29.5" cy="23" r="2" fill="#42b2d6" />
+                <circle cx="35.5" cy="23" r="2" fill="#42b2d6" />
+            </svg>
+        </button>
+
+        <div id="telegram-qr-container"
+            class="hidden absolute bottom-20 right-0 p-4 bg-white shadow-xl rounded-2xl border border-pink-100">
+            <p class="text-xs font-bold text-center mb-2 text-slate-700">Scan to chat!</p>
+            <div class="w-36 h-36 bg-slate-200 rounded-xl flex items-center justify-center"><img
+                    src=" " alt=""></div>
+        </div>
+    </div>
+
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact"
+        class="bg-white p-8 rounded-3xl border-3 border-pink-50 hover:border-pink-200  text-slate 400 pt-20 pb-8 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16 relative z-10">
+            <div data-aos="fade-up" data-aos-delay="100">
+                <span class="text-1xl font-pink text-white tracking-wider">SABAY<span
+                        class="cute-title text-1xl md:text-2xl font-bold mb-3 text-pink-400 leading-tight">HOST</span></span>
+                <p class="mt-4 text-sm leading-relaxed text-slate-400">
+                    Providing optimal, localized web services, custom software, and technology educational curriculum in
+                    Cambodia.
+                </p>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="200">
+                <h4 class="text-white font-bold mb-5 tracking-wide">Our Services</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Technical
+                            System Support</a></li>
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Infrastructure
+                            Hosting</a></li>
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Software
+                            Development Services</a></li>
+                    <li><a href="#"
+                            class="hover:text-white hover:translate-x-1 inline-block transition-all duration-200">Mobile
+                            App Services</a></li>
+                </ul>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="300">
+                <h4 class="text-white font-bold mb-5 tracking-wide">Contact Info</h4>
+                <ul class="space-y-3 text-sm">
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-amber-500 w-5"></i>
+                        Phnom Penh, Cambodia</li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-blue-500 w-5"></i><a
+                            href="tel:+85510935945">010 935 945</a>
+                    </li>
+                    <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-blue-500 w-5"></i><a
+                            href="tel:+85510935945">010 935 945</a>
+                    </li>
+                </ul>
+            </div>
+            <div data-aos="fade-up" data-aos-delay="400">
+                <h4 class="text-white font-bold mb-5 tracking-wide">Connect</h4>
+                <a href=" " target="_blank"
+                    class="inline-flex items-center gap-2 bg-pink-500 text-white px-5 py-2.5 rounded-xl text-sm font-semibold hover:bg-blue-500 hover:scale-105 active:scale-95 transition-all duration-300 shadow-lg shadow-blue-500/10">
+                    <i class="fab fa-telegram text-base"></i> Telegram Channel
+                </a>
+            </div>
+        </div>
+
+        <div
+            class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-900 text-center text-xs text-slate-600">
+            <p>&copy; Copyright Sabay Host. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../JS/cloudvpn.js"></script>
+
+    <!-- AOS Script Injection & Initialization for Viewport Capture -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+
+        AOS.init({
+            offset: 120,
+            delay: 80,
+            duration: 700,
+            easing: 'ease-out-quad',
+            once: true,
+        });
+    </script>
+
+
+
+
+
+
+
+</body>
+
+</html>

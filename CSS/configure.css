@@ -1,0 +1,16 @@
+
+/* Only spin when the button does NOT have the 'open' class */
+#widget-toggle-btn:not(.open) {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(365deg); }
+}
+
+ 
+
+       
+
+

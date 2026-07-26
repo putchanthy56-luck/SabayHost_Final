@@ -1,0 +1,188 @@
+ html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #fff8fa;
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        .bg-magic-orb {
+            animation: bubbleGlow 10s ease-in-out infinite;
+            filter: blur(60px);
+        }
+
+        .cute-title {
+            font-family: 'Fredoka', sans-serif;
+        }
+
+        /* Gradient animation background logic */
+        @keyframes pulseGlow {
+
+            0%,
+            100% {
+                transform: scale(1);
+                opacity: 0.15;
+                filter: blur(40px);
+            }
+
+            50% {
+                transform: scale(1.1);
+                opacity: 0.25;
+                filter: blur(60px);
+            }
+
+        }
+
+        /* Whimsical Floating & Bounce Animations */
+        @keyframes gentleFloat {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-10px) rotate(1.5deg);
+            }
+        }
+
+        @keyframes cloudDrift {
+
+            0%,
+            100% {
+                transform: translateX(0px);
+                opacity: 0.2;
+            }
+
+            50% {
+                transform: translateX(30px);
+                opacity: 0.4;
+            }
+        }
+
+        /* Super silky bubble entry animation */
+        @keyframes smoothBubblePop {
+            0% {
+                transform: scale(0.4) translateY(30px);
+                opacity: 0;
+                filter: blur(5px);
+                /* Soft blur fade-in for smoothness */
+            }
+
+            100% {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+                filter: blur(0px);
+            }
+        }
+
+        /* Continuous, ultra-smooth happy cloud dancing loop */
+        @keyframes smoothJellyFloat {
+
+            0%,
+            100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-8px) rotate(1deg);
+                /* Very gentle slide up and twist */
+            }
+        }
+
+        /* The style for your animated gradient word */
+        .text-gradient-wave {
+            background-size: 200% 200%;
+            animation: gradientMove 4s linear infinite;
+        }
+
+        /* Apply the updated smooth controls here */
+        .jelly-text {
+            display: inline-block;
+            /* Uses custom spring curve for premium, silky smoothness */
+            animation:
+                smoothBubblePop 1.2s cubic-bezier(0.34, 1.56, 0.64, 1) forwards,
+                smoothJellyFloat 4s ease-in-out infinite 1.2s;
+            /* Starts floating after popping in */
+        }
+
+
+
+
+
+        .bg-glow-orb {
+            animation: pulseGlow 8s ease-in-out infinite;
+        }
+
+        /* Single Page Application views transition classes */
+        .app-view {
+            display: none;
+        }
+
+        .app-view.active {
+            display: block;
+        }
+
+        .cute-float {
+            animation: gentleFloat 6s ease-in-out infinite;
+        }
+
+        .cloud-bg {
+            animation: cloudDrift 12s ease-in-out infinite;
+        }
+
+        /* Single Page Application views transition classes */
+        .app-view {
+            display: none;
+        }
+
+        .app-view.active {
+            display: block;
+        }
+
+        /* Custom scrollbar for cute look */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #fff5f6;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #ffb1b9;
+            border-radius: 20px;
+        }
+
+        section {
+    display: block !important;
+}
+
+/* Add this to your CSS file */
+.app-view {
+    display: none;
+}
+.app-view.active {
+    display: block;
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+/* Custom spinning animation */
+.rolling-icon {
+    animation: spin 3s linear infinite;
+}
+
+/* Pause spinning when the 'open' class is active */
+#widget-toggle-btn.open .rolling-icon {
+    animation-play-state: paused !important;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(365deg); }
+}
